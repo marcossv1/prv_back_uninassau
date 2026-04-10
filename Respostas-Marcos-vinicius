@@ -1,0 +1,10 @@
+1: git init cria um repositório git do zero na sua máquina e git clone copia um repositório que já existe
+2: git status mostra o estado atual do repositório
+3: git add seleciona quais alterações você quer salvar o commit.
+4: git fetch baixa as atualizações do repositorio remoto sem aplicar, git pull baixa e ja aplica automaticamente
+5: branch é uma linha de desenvolvimento separada serve para: corrigir, criar,testar coisas sem mexer no código principal.
+6: pull request é uma solicitação para juntar uma branch com outra.
+7: branch de origem (source):onde suas alterações estão e destino (target) para onde você quer enviar essas alterações.
+8: vai acontecer um conflito pois estão sendo usadas mais de uma linha.
+9: .gitgnore define os arquivos que o git deve ignorar.
+10: README.md arquivo de apresentação projeto.
